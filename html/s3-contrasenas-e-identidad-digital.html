@@ -57,6 +57,15 @@
 </div>
 
 <h2>Una buena contraseña</h2>
+<p>Quien quiere entrar en tu cuenta no adivina tu contraseña a mano: usa programas que prueban
+muchísimas combinaciones cada segundo, sin cansarse. Empiezan por lo fácil: las contraseñas más usadas
+(como <code>123456</code>), las palabras del diccionario, los nombres y las fechas. Si la tuya no está
+entre ellas, al programa solo le queda probar todas las combinaciones posibles, y cada carácter que
+añades multiplica las que tiene que probar. Por eso una contraseña corta y conocida cae en segundos y una
+larga y variada puede aguantar muchísimos años. El tiempo que tardaría ese programa en adivinarla es el
+<strong>tiempo de ruptura</strong>; el comprobador del Reto 1 lo llama «tiempo estimado de agrietamiento» y tu
+plantilla, «tiempo estimado en romperse»: las tres cosas son lo mismo. Una buena contraseña cumple cuatro
+condiciones:</p>
 <ul>
   <li>Es <strong>larga</strong> (mejor 12 caracteres o más).</li>
   <li>Mezcla <strong>mayúsculas, minúsculas, números y símbolos</strong>.</li>
@@ -70,8 +79,8 @@
 
 <h2>Gestores y doble factor</h2>
 <ul>
-  <li><strong>Gestor de contraseñas</strong>: un programa que guarda tus contraseñas cifradas; solo recuerdas una, la maestra.</li>
-  <li><strong>Verificación en dos pasos (2FA)</strong>: además de la contraseña, pide un código del móvil. Añade una barrera frente al robo de la contraseña, aunque no elimina todos los riesgos. <strong>Actívalo en el correo y las redes sociales.</strong></li>
+  <li><strong>Gestor de contraseñas</strong>: un programa que guarda tus contraseñas cifradas (en un código que nadie puede leer sin la clave); solo recuerdas una, la <strong>contraseña maestra</strong>, que abre el gestor.</li>
+  <li><strong>Verificación en dos pasos</strong>, también llamada <strong>doble factor</strong> o <strong>2FA</strong> (siglas en inglés de «autenticación de dos factores»): además de la contraseña, pide un segundo dato, normalmente un código que llega al móvil o que genera una app y que cambia cada poco tiempo. Así, aunque alguien robe tu contraseña, sin ese código no puede entrar. No elimina todos los riesgos (por ejemplo, si te engañan para que des el código), pero añade una barrera muy eficaz. <strong>Actívalo en el correo y las redes sociales.</strong></li>
 </ul>
 
 <figure id="fig-idev-ciber-03" class="ciber-figura" style="display:block;max-width:780px;margin:1.5em auto;text-align:center;">
@@ -91,15 +100,27 @@
   </ol>
 </div>
 
+<h2>Phishing: cuando el ataque es un engaño</h2>
+<p>El <strong>phishing</strong> es un engaño que imita a una web o a un correo de confianza (tu banco, una red
+social, una tienda) para robarte datos. El nombre viene de <em>fishing</em>, «pescar» en inglés: el
+atacante lanza el anzuelo y espera a que alguien pique. Un ejemplo: te llega un correo que parece de una
+empresa de paquetería y dice «Tu paquete está retenido. Paga los gastos de envío en este enlace antes de
+24 horas o lo devolveremos». El enlace lleva a una web que copia a la de la empresa y te pide los datos de
+la tarjeta. No ataca a tu móvil: te ataca a ti, metiéndote prisa para que no te pares a pensar.</p>
+
 <div class="bloque bloque-actividad">
   <p class="bloque-titulo">Reto 2 · Cazadores de phishing (mínimo común)</p>
-  <p>El <strong>phishing</strong> es un engaño que imita a una web o correo de confianza (tu banco, una red social) para robarte datos. Pon a prueba tu ojo con el test de Google/Jigsaw, sin cuenta y en español:
+  <p>Pon a prueba tu ojo con el test de Google/Jigsaw, sin cuenta y en español:
   <a href="https://phishingquiz.withgoogle.com/?hl=es" target="_blank" rel="noopener">phishingquiz.withgoogle.com</a>.</p>
   <p>Al terminar, apunta en tu <strong>plantilla de respuestas</strong> <strong>tres señales</strong> que delatan un correo falso (por ejemplo: la dirección del remitente, enlaces raros, prisa o amenazas). Puedes pegar también una captura del resultado.</p>
 </div>
 
 <h2>Identidad y huella digital</h2>
 <p>Tu <strong>identidad digital</strong> es todo lo que te representa en la red (perfiles, fotos, comentarios). Tu <strong>huella digital</strong> es el rastro que dejas: mucho de lo que publicas <strong>puede quedar para siempre</strong>, aunque lo borres.</p>
+<p>Por ejemplo, tu perfil de una red social, con tu nombre de usuario y tu foto, forma parte de tu
+identidad digital: es cómo te ven los demás en la red. Los comentarios que escribes, las fotos en las que
+te etiquetan y lo que buscas o compras van dejando tu huella. Y «aunque lo borres» es literal: otra
+persona puede haber hecho una captura o haberlo compartido antes de que lo quites.</p>
 <div class="bloque bloque-formula">
   <p class="bloque-titulo">Lo que hay que llevarse</p>
   <p>Antes de publicar, pregúntate: «¿Me importaría que esto lo viera cualquiera dentro de 10 años?». Si la respuesta es sí, no lo publiques.</p>
@@ -107,7 +128,7 @@
 
 <div class="bloque bloque-nota">
   <p class="bloque-titulo">Ampliación (opcional)</p>
-  <p>Entra en <a href="https://haveibeenpwned.com" target="_blank" rel="noopener">haveibeenpwned.com</a> (sin cuenta) y comprueba si un correo <em>de ejemplo</em> ha aparecido en filtraciones conocidas. ¿Qué deberías hacer si tu correo real sale en la lista?</p>
+  <p>Entra en <a href="https://haveibeenpwned.com" target="_blank" rel="noopener">haveibeenpwned.com</a> (sin cuenta) y comprueba si un correo <em>de ejemplo</em> ha aparecido en filtraciones conocidas (listas de cuentas robadas a empresas que han sufrido un ataque). ¿Qué deberías hacer si tu correo real sale en la lista?</p>
 </div>
 
 </div>
